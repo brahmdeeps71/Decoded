@@ -1,0 +1,6 @@
+{
+  "name": "Decoded",
+  "description": "A male-centric preference matching dating platform with real-time compatibility scoring, curated discovery, and live chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
